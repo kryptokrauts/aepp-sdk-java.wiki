@@ -29,7 +29,7 @@ UnsignedTx unsignedTx =
         transactionService.createUnsignedTransaction(spendTx).blockingGet();
 ```
 
-## Example code to generate and post a transaction
+## Generate and post a transaction
 ```java
 // secret needed to recover KeyPair and sign tx
 final String testSecret = "<your_private_key>";
@@ -92,7 +92,7 @@ Tx signedTx =
 PostTxResponse txResponse = transactionService.postTransaction(signedTx).blockingGet();
 ```
 
-## Example code to generate a HD wallet
+## Generate a HD wallet
 The implementation of HD wallets is based on [bitcoinj](https://github.com/bitcoinj/bitcoinj)
 
 Although possible, it's not recommended to create the HD wallet based on a user choosen list of mnemonic words, because this will lack randomicity. Additionally it's strongly recommended to set password, which additionally salts the mnemonic phrase and increases security.
