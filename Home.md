@@ -1,4 +1,5 @@
-# Preparations
+# How to add the SDK to your project
+
 ## System dependencies
 - Java 8
 - Sodium library for encryption, decryption, ...
@@ -14,7 +15,8 @@
         - get latest release [libsodium](https://download.libsodium.org/libsodium/releases/)
         - download the latest pre-built binary (e.g. `libsodium-1.0.16-msvc.zip`)
         - extract `libsodium.dll` to `C:\Windows\System32`
-## Add the SDK to your project
+
+## Include aepp-sdk-java as dependency
 You can choose between release versions or snapshot version when adding the SDK to your project.
 
 ### Include a release version
