@@ -33,13 +33,13 @@ You can choose between release versions or snapshot version when adding the SDK 
 
 <!-- explicitly manage dependency to guava due to multiple versions in transitive dependencies of the SDK -->
 <dependencyManagement>
-	<dependencies>
-		<dependency>
-			<groupId>com.google.guava</groupId>
-			<artifactId>guava</artifactId>
-			<version>27.1-jre</version>
-		</dependency>
-	</dependencies>
+  <dependencies>
+    <dependency>
+      <groupId>com.google.guava</groupId>
+      <artifactId>guava</artifactId>
+      <version>27.1-jre</version>
+    </dependency>
+  </dependencies>
 </dependencyManagement>
 
 <dependency>
@@ -83,13 +83,13 @@ Here's the [list of snapshot versions](https://oss.jfrog.org/webapp/#/artifacts/
 
 <!-- explicitly manage dependency to guava due to multiple versions in transitive dependencies of the SDK -->
 <dependencyManagement>
-	<dependencies>
-		<dependency>
-			<groupId>com.google.guava</groupId>
-			<artifactId>guava</artifactId>
-			<version>27.1-jre</version>
-		</dependency>
-	</dependencies>
+  <dependencies>
+    <dependency>
+      <groupId>com.google.guava</groupId>
+      <artifactId>guava</artifactId>
+      <version>27.1-jre</version>
+    </dependency>
+  </dependencies>
 </dependencyManagement>
 
 <dependencies>
