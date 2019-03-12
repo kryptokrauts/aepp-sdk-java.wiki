@@ -31,6 +31,17 @@ You can choose between release versions or snapshot version when adding the SDK 
   </repository>
 </repositories>
 
+<!-- explicitly manage dependency to guava due to multiple versions in transitive dependencies of the SDK -->
+<dependencyManagement>
+	<dependencies>
+		<dependency>
+			<groupId>com.google.guava</groupId>
+			<artifactId>guava</artifactId>
+			<version>27.1-jre</version>
+		</dependency>
+	</dependencies>
+</dependencyManagement>
+
 <dependency>
     <groupId>com.kryptokrauts</groupId>
     <artifactId>aepp-sdk-java</artifactId>
@@ -69,6 +80,17 @@ Here's the [list of snapshot versions](https://oss.jfrog.org/webapp/#/artifacts/
     <url>https://oss.jfrog.org/artifactory/oss-snapshot-local</url>
   </repository>
 </repositories>
+
+<!-- explicitly manage dependency to guava due to multiple versions in transitive dependencies of the SDK -->
+<dependencyManagement>
+	<dependencies>
+		<dependency>
+			<groupId>com.google.guava</groupId>
+			<artifactId>guava</artifactId>
+			<version>27.1-jre</version>
+		</dependency>
+	</dependencies>
+</dependencyManagement>
 
 <dependencies>
   <dependency>
