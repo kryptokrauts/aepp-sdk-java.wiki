@@ -29,6 +29,11 @@ You can choose between release versions or snapshot version when adding the SDK 
     <id>jcenter</id>
     <url>https://jcenter.bintray.com/</url>
   </repository>
+  <!-- add repository to resolve tuweni library supporting RLP encoding -->
+  <repository>
+    <id>tuweni</id>
+    <url>https://dl.bintray.com/tuweni/tuweni/</url>
+  </repository>
 </repositories>
 
 <!-- explicitly manage dependency to guava due to multiple versions in transitive dependencies of the SDK -->
