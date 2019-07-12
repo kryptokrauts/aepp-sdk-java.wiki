@@ -36,21 +36,10 @@ You can choose between release versions or snapshot version when adding the SDK 
   </repository>
 </repositories>
 
-<!-- explicitly manage dependency to guava due to multiple versions in transitive dependencies of the SDK -->
-<dependencyManagement>
-  <dependencies>
-    <dependency>
-      <groupId>com.google.guava</groupId>
-      <artifactId>guava</artifactId>
-      <version>27.1-jre</version>
-    </dependency>
-  </dependencies>
-</dependencyManagement>
-
 <dependency>
     <groupId>com.kryptokrauts</groupId>
     <artifactId>aepp-sdk-java</artifactId>
-    <version>1.1.0</version>
+    <version>1.2.0</version>
 </dependency>
 ...
 ```
@@ -59,9 +48,10 @@ You can choose between release versions or snapshot version when adding the SDK 
 ```groovy
 repositories {
   jcenter()
+  maven { url "https://dl.bintray.com/tuweni/tuweni" }
 }
 
-compile "com.kryptokrauts:aepp-sdk-java:1.1.0"
+compile "com.kryptokrauts:aepp-sdk-java:1.2.0"
 ```
 
 ### Include a snapshot version
@@ -80,28 +70,22 @@ Here's the [list of snapshot versions](https://oss.jfrog.org/webapp/#/artifacts/
     <id>jcenter</id>
     <url>https://jcenter.bintray.com/</url>
   </repository>
+  <!-- add repository to resolve tuweni library supporting RLP encoding -->
+  <repository>
+    <id>tuweni</id>
+    <url>https://dl.bintray.com/tuweni/tuweni/</url>
+  </repository>
   <repository>
     <id>oss-snapshot-local</id>
     <url>https://oss.jfrog.org/artifactory/oss-snapshot-local</url>
   </repository>
 </repositories>
 
-<!-- explicitly manage dependency to guava due to multiple versions in transitive dependencies of the SDK -->
-<dependencyManagement>
-  <dependencies>
-    <dependency>
-      <groupId>com.google.guava</groupId>
-      <artifactId>guava</artifactId>
-      <version>27.1-jre</version>
-    </dependency>
-  </dependencies>
-</dependencyManagement>
-
 <dependencies>
   <dependency>
     <groupId>com.kryptokrauts</groupId>
     <artifactId>aepp-sdk-java</artifactId>
-    <version>1.1.1-SNAPSHOT</version>
+    <version>1.2.1-SNAPSHOT</version>
   </dependency>
 </dependencies>
 ...
@@ -112,7 +96,8 @@ Here's the [list of snapshot versions](https://oss.jfrog.org/webapp/#/artifacts/
 repositories {
   jcenter()
   maven { url "https://oss.jfrog.org/artifactory/oss-snapshot-local" }
+  maven { url "https://dl.bintray.com/tuweni/tuweni" }
 }
 
-compile "com.kryptokrauts:aepp-sdk-java:1.1.1-SNAPSHOT"
+compile "com.kryptokrauts:aepp-sdk-java:1.2.1-SNAPSHOT"
 ```
