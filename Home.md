@@ -13,7 +13,7 @@
             - `apt-get install libsodium18`
     - Windows
         - get latest release [libsodium](https://download.libsodium.org/libsodium/releases/)
-        - download the latest pre-built binary (e.g. `libsodium-1.0.16-msvc.zip`)
+        - download the latest pre-built binary (e.g. `libsodium-1.0.18-msvc.zip`)
         - extract `libsodium.dll` to `C:\Windows\System32`
 
 ## Include aepp-sdk-java as dependency
